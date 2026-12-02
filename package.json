@@ -4,11 +4,13 @@
   "description": "",
   "main": "index.js",
  
+
 "scripts": {
   "test": "echo \"No tests configured\"",
   "build": "npx tailwindcss -i ./css/input.css -o ./css/output.css",
   "dev": "vite"
 }
+
 
   "keywords": [],
   "author": "",
